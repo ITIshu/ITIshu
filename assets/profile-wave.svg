@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+<title id="title">Ishant | IT student and developer</title>
+<desc id="desc">A mint signal travels along a circuit trace over a midnight blue grid.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#263651"/></pattern>
+  <linearGradient id="sky"><stop stop-color="#101c34"/><stop offset="1" stop-color="#162a46"/></linearGradient>
+</defs>
+<style>
+.signal { stroke-dasharray: 12 88; animation: travel 4s linear infinite; }
+@keyframes travel { to { stroke-dashoffset: -100; } }
+@media (prefers-reduced-motion: reduce) { .signal { animation: none; } }
+</style>
+<rect width="960" height="240" rx="18" fill="url(#sky)"/>
+<rect x="416" y="24" width="520" height="192" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="48" y="70" fill="#81edce" font-size="16" letter-spacing="3">ITISHU / GITHUB</text>
+<text x="44" y="145" fill="#f3f7ff" font-size="76" font-weight="700">Ishant</text>
+<text x="48" y="188" fill="#c2d2e9" font-size="22">IT student and developer</text>
+</g>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path id="trace" d="M438 145 H500 L534 111 H576 L608 143 L665 86 L701 122 H754 L781 95 H834 L865 126 H915" stroke="#557992" stroke-width="4"/>
+<path class="signal" pathLength="100" d="M438 145 H500 L534 111 H576 L608 143 L665 86 L701 122 H754 L781 95 H834 L865 126 H915" stroke="#81ffda" stroke-width="6"/>
+</g>
+<g fill="#81ffda"><circle cx="438" cy="145" r="5"/><circle cx="915" cy="126" r="5"/></g>
+</svg>
