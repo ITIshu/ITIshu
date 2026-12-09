@@ -4,6 +4,8 @@
 
 ## Hi, I'm Ishant
 
+<img align="right" width="180" src="./assets/ishant-grey-hologram-animation-loop.gif" alt="Silver hologram portrait of Ishant with an animated scan line">
+
 I'm a BTech Information Technology student. I practice data structures in C++ and build browser tools with React and TypeScript. My favorite part of building an editor is getting the small interactions right, from finding a file to jumping between search results.
 
 ### Featured project
@@ -24,5 +26,6 @@ I'm a BTech Information Technology student. I practice data structures in C++ an
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-rocket-dark.svg">
-  <img alt="A rocket visits squares on Ishant's GitHub contribution calendar." src="./assets/github-contribution-grid-rocket.svg" width="100%">
+  <img alt="A pixel rocket tracks an asteroid in a blinking reticle over Ishant's contribution calendar." src="./assets/github-contribution-grid-rocket.svg" width="100%">
 </picture>
+
