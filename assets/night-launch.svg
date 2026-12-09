@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title">
+<title id="title">Night launch of a three-core orbital rocket</title>
+<defs>
+<linearGradient id="sky" x2=".28" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#050c24"/><stop offset=".6" stop-color="#203654"/><stop offset="1" stop-color="#be8074"/></linearGradient>
+<linearGradient id="metal"><stop stop-color="#657789"/><stop offset=".38" stop-color="#f4f3ed"/><stop offset=".65" stop-color="#c3ccd1"/><stop offset="1" stop-color="#435268"/></linearGradient>
+<linearGradient id="fire" x2="0" y2="1"><stop stop-color="white"/><stop offset=".3" stop-color="#ffdd81"/><stop offset=".75" stop-color="#ff762d"/><stop offset="1" stop-color="#d94b44" stop-opacity="0"/></linearGradient>
+<pattern id="truss" width="22" height="20" patternUnits="userSpaceOnUse"><path d="M0 0L22 20H0L22 0" fill="none" stroke="#6a7c88" stroke-width="2"/></pattern>
+<g id="booster"><path d="M-8 0 Q-8 -12 0 -24 Q8 -12 8 0 V79 H-8Z" fill="url(#metal)"/><path d="M-8 8H8M-8 65H8" stroke="#475660" stroke-width="3"/><path d="M-5 79H5L7 85H-7Z" fill="#253345"/></g>
+<style>
+.flight{animation:launch 10s infinite}.flame{opacity:0;animation:ignite 10s infinite}.three,.two,.one{opacity:0;animation:count 10s step-end infinite}.two{animation-delay:1s}.one{animation-delay:2s}
+@keyframes count{0%{opacity:1}10%,100%{opacity:0}}
+@keyframes ignite{0%,27%,100%{opacity:0}30%,96%{opacity:1}}
+@keyframes launch{0%,30%{transform:translateY(0)}85%,100%{transform:translateY(-460px);animation-timing-function:linear}30%{animation-timing-function:ease-in}}
+@media(prefers-reduced-motion:reduce){.flight,.flame,.three,.two,.one{animation:none}}
+</style></defs>
+<rect width="960" height="360" fill="url(#sky)"/>
+<path d="M80 40h2m151 40h2m70-48h2m145 54h2m192-43h2m95 68h2m100-54h2m69 88h2" stroke="#d9e7ed" stroke-width="2"/>
+<path d="M0 290L90 266 160 278 310 249 430 280 550 267 670 283 820 254 960 272V360H0" fill="#28354a"/>
+<path d="M0 306Q180 283 370 303T760 296L960 289V360H0" fill="#131e31"/>
+<g font-family="monospace" fill="#d1dfeb"><text x="49" y="115" font-size="15" letter-spacing="3">ITISHU / FLIGHT 01</text><text x="45" y="177" font-family="Arial,sans-serif" font-size="53" font-weight="700">Night launch</text><g font-size="21" fill="#ffd7a4"><text x="49" y="216" class="three">T − 3</text><text x="49" y="216" class="two">T − 2</text><text x="49" y="216" class="one">T − 1</text></g></g>
+<path d="M576 299V145H598V299Z" fill="url(#truss)" stroke="#617382" stroke-width="3"/><path d="M588 145V121M598 164H623M598 224H619" stroke="#85969f" stroke-width="3"/><circle cx="588" cy="121" r="2.6" fill="#ff756b"/>
+<rect x="571" y="289" width="111" height="12" rx="2" fill="#475565"/>
+<g class="flight">
+<g class="flame" fill="url(#fire)"><path d="M617 280Q612 307 624 341Q635 306 631 280Z"/><path d="M633 282Q627 310 643 358Q658 308 651 282Z"/><path d="M654 280Q649 305 661 342Q674 305 668 280Z"/></g>
+<use href="#booster" x="624" y="199"/><use href="#booster" x="661" y="199"/>
+<path d="M632 274V154L629 146V124Q630 106 642 93Q655 107 656 124V146L653 154V274Z" fill="url(#metal)"/>
+<path d="M632 164H653V180H632Z" fill="#233142"/><path d="M633 153H652M633 251H652M633 267H652" stroke="#87939a"/><path d="M636 275H649L652 284H633Z" fill="#252c38"/>
+<text transform="translate(645 235) rotate(-90)" font-family="monospace" font-size="7" letter-spacing="1" fill="#293545">ITI / 01</text></g>
+</svg>
