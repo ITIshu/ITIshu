@@ -19,3 +19,10 @@ I'm a BTech Information Technology student. I practice data structures in C++ an
 - **React and TypeScript** — exploring how the pieces of a code editor fit together.
 
 [More repositories](https://github.com/ITIshu?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/ishant-saraogi-0488b735b/)
+
+## Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ITIshu/ITIshu/gh-pages/github-contribution-grid-snake-dark.svg">
+  <img alt="A snake moves across Ishant's GitHub contribution calendar." src="https://raw.githubusercontent.com/ITIshu/ITIshu/gh-pages/github-contribution-grid-snake.svg" width="100%">
+</picture>
