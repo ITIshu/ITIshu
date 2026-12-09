@@ -20,14 +20,9 @@ I'm a BTech Information Technology student. I practice data structures in C++ an
 
 [More repositories](https://github.com/ITIshu?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/ishant-saraogi-0488b735b/)
 
-## Rocket launch
-
-![Animated three-core rocket lifting off at night](./assets/night-launch.svg)
-
-## Contribution snake
+## Contribution rocket
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ITIshu/ITIshu/gh-pages/github-contribution-grid-snake-dark.svg">
-  <img alt="A snake moves across Ishant's GitHub contribution calendar." src="https://raw.githubusercontent.com/ITIshu/ITIshu/gh-pages/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-rocket-dark.svg">
+  <img alt="A rocket visits squares on Ishant's GitHub contribution calendar." src="./assets/github-contribution-grid-rocket.svg" width="100%">
 </picture>
-
