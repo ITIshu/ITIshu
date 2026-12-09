@@ -26,6 +26,5 @@ I'm a BTech Information Technology student. I practice data structures in C++ an
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-rocket-dark.svg">
-  <img alt="A pixel rocket tracks an asteroid in a blinking reticle over Ishant's contribution calendar." src="./assets/github-contribution-grid-rocket.svg" width="100%">
+  <img alt="A spacecraft turns through Ishant's contribution calendar, clearing asteroids as it reaches them." src="./assets/github-contribution-grid-rocket.svg" width="100%">
 </picture>
-
